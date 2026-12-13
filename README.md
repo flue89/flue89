@@ -1,16 +1,21 @@
-## Hi there 👋
+### 👋 Account Moved to [@mzartdev](https://github.com)
 
-<!--
-**flue89/flue89** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This profile (`flue89`) is archived. All current open-source repositories, SDKs, and infrastructure projects live under my primary account:
 
-Here are some ideas to get you started:
+👉 **[https://github.com](https://github.com)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Current Work & Links
+
+* **Consultancy:** [MZ Art-Dev](https://mzartdev.com) — Backend & Cloud Architecture by Mateusz Zastawny
+* **Main Product:** [EU Invoice API](https://euinvoiceapi.com) ([GitHub Org](https://github.com)) — Stateless XRechnung & ZUGFeRD API
+* **SDK Package:** `@euinvoiceapi/client` on npm
+
+---
+
+### 📫 Contact
+
+* **GitHub:** [https://github.com](https://github.com)
+* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* **Email:** contact@mzartdev.com
