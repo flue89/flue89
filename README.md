@@ -9,13 +9,13 @@ This profile (`flue89`) is archived. All current open-source repositories, SDKs,
 ### 🚀 Current Work & Links
 
 * **Consultancy:** [MZ Art-Dev](https://mzartdev.com) — Backend & Cloud Architecture by Mateusz Zastawny
-* **Main Product:** [EU Invoice API](https://euinvoiceapi.com) ([GitHub Org](https://github.com)) — Stateless XRechnung & ZUGFeRD API
+* **Main Product:** [EU Invoice API](https://euinvoiceapi.com) ([GitHub Org](https://github.com/euinvoiceapi)) — Stateless XRechnung & ZUGFeRD API
 * **SDK Package:** `@euinvoiceapi/client` on npm
 
 ---
 
 ### 📫 Contact
 
-* **GitHub:** [https://github.com](https://github.com)
-* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* **GitHub:** [github.com/mzartdev](https://github.com/mzartdev)
+* **LinkedIn:** [linkedin.com](https://www.linkedin.com/company/mzartdev/home)
 * **Email:** contact@mzartdev.com
